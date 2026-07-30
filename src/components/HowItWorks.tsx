@@ -53,6 +53,11 @@ export default function HowItWorks({ onCtaClick }: HowItWorksProps) {
           </p>
         </div>
 
+        {/* Funnel Graphic */}
+        <div className="flex justify-center mb-12">
+          <img src="/funnel.png" alt="E-Mail Marketing Funnel" className="w-full max-w-lg object-contain drop-shadow-xl" />
+        </div>
+
         {/* Steps Grid */}
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8 relative">
           

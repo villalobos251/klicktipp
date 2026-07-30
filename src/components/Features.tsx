@@ -61,7 +61,7 @@ export default function Features({ onCtaClick }: FeaturesProps) {
           <div className="md:col-span-4 flex flex-col items-center justify-center">
             <div className="w-full max-w-[280px] sm:max-w-[300px] bg-white rounded-2xl border border-neutral-200 p-3 shadow-md hover:border-[#f2a900] transition-colors">
               <img
-                src="/features-image.webp"
+                src="/features-image.jpg"
                 alt="KlickTipp - Die wichtigsten Funktionen"
                 className="rounded-xl w-full object-cover aspect-square shadow-inner"
                 width={500}

@@ -3,7 +3,7 @@ import { Shield, Sparkles, X, Check, Mail, Phone, MapPin, Send } from "lucide-re
 import { motion, AnimatePresence } from "motion/react";
 
 export default function Footer() {
-  const [activeModal, setActiveModal] = useState<"privacy" | "terms" | "contact" | null>(null);
+  const [activeModal, setActiveModal] = useState<"privacy" | "terms" | "contact" | "impressum" | null>(null);
 
   // Contact form state
   const [contactName, setContactName] = useState("");
@@ -83,6 +83,7 @@ export default function Footer() {
               <div className="flex flex-wrap justify-center sm:justify-start gap-x-4 gap-y-1 text-neutral-500 font-bold">
                 <button onClick={() => setActiveModal("privacy")} className="hover:text-white cursor-pointer transition-colors">Datenschutz</button>
                 <button onClick={() => setActiveModal("terms")} className="hover:text-white cursor-pointer transition-colors">Nutzungsbedingungen</button>
+                <button onClick={() => setActiveModal("impressum")} className="hover:text-white cursor-pointer transition-colors">Impressum</button>
               </div>
             </div>
           </div>
@@ -117,6 +118,7 @@ export default function Footer() {
                   {activeModal === "privacy" && "Datenschutzrichtlinien"}
                   {activeModal === "terms" && "Nutzungsbedingungen"}
                   {activeModal === "contact" && "Kontakt & Support"}
+                  {activeModal === "impressum" && "Impressum"}
                 </h3>
                 <button
                   id="modal-close-btn"
@@ -131,16 +133,16 @@ export default function Footer() {
               <div className="p-6 overflow-y-auto space-y-4 text-sm text-neutral-600 leading-relaxed font-medium">
                 {activeModal === "privacy" && (
                   <div className="space-y-4">
-                    <p className="text-xs text-neutral-400 font-bold tracking-wider uppercase mb-2">Datenschutzerklärung für https://www.klicktipp.vercel.app</p>
+                    <p className="text-xs text-neutral-400 font-bold tracking-wider uppercase mb-2">Datenschutzerklärung für https://klicktipp.shopservice.online</p>
                     
                     <p className="font-bold text-neutral-800 mt-4">1. Datenschutz im Überblick</p>
                     <p>
-                      Der Schutz Ihrer persönlichen Daten ist uns ein wichtiges Anliegen. Wir verarbeiten Ihre personenbezogenen Daten auf unserer Website <a href="https://www.klicktipp.vercel.app" target="_blank" rel="noopener noreferrer" className="text-amber-600 hover:underline">https://www.klicktipp.vercel.app</a> in Übereinstimmung mit den anwendbaren gesetzlichen Datenschutzvorschriften, insbesondere der europäischen Datenschutz-Grundverordnung (DSGVO) und dem Bundesdatenschutzgesetz (BDSG).
+                      Der Schutz Ihrer persönlichen Daten ist uns ein wichtiges Anliegen. Wir verarbeiten Ihre personenbezogenen Daten auf unserer Website <a href="https://klicktipp.shopservice.online" target="_blank" rel="noopener noreferrer" className="text-amber-600 hover:underline">https://klicktipp.shopservice.online</a> in Übereinstimmung mit den anwendbaren gesetzlichen Datenschutzvorschriften, insbesondere der europäischen Datenschutz-Grundverordnung (DSGVO) und dem Bundesdatenschutzgesetz (BDSG).
                     </p>
 
                     <p className="font-bold text-neutral-800 mt-4">2. Verantwortliche Stelle</p>
                     <p>
-                      Verantwortlich für die Datenverarbeitung auf dieser Website ist die KlickTipp Landingpage-Demo. Für Anfragen zum Datenschutz wenden Sie sich bitte an unseren Support unter support@klicktipp.de.
+                      Verantwortlich für die Datenverarbeitung auf dieser Website ist Shopservice Online. Für Anfragen zum Datenschutz wenden Sie sich bitte an unseren Support unter support@shopservice.online.
                     </p>
 
                     <p className="font-bold text-neutral-800 mt-4">3. Datenerfassung und Zwecke der Datenverarbeitung</p>
@@ -184,7 +186,21 @@ export default function Footer() {
                     </p>
                   </div>
                 )}
-
+                {activeModal === "impressum" && (
+                  <div className="space-y-4">
+                    <p className="font-bold text-neutral-800">Angaben gemäß § 5 TMG</p>
+                    <p>
+                      Shopservice Online<br />
+                      Avenida Gualtar 810<br />
+                      03572-010 São Paulo, SP<br />
+                      Brasilien
+                    </p>
+                    <p className="font-bold text-neutral-800 mt-4">Kontakt</p>
+                    <p>
+                      E-Mail: support@shopservice.online
+                    </p>
+                  </div>
+                )}
                 {activeModal === "contact" && (
                   <div className="space-y-6">
                     <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 text-center">

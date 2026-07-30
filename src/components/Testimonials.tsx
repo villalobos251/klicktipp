@@ -94,7 +94,7 @@ export default function Testimonials() {
             {/* Left Column: Woman's headshot (Brunette smiling on blurred nature background) */}
             <div className="w-full md:w-1/3 shrink-0 flex justify-center">
               <img
-                src="/testimonials-image.webp"
+                src="/testimonials-image.jpg"
                 alt="KlickTipp Anwenderin"
                 className="rounded-xl w-full max-w-[240px] object-cover aspect-[3/4] shadow-md border border-neutral-100"
                 width={600}
